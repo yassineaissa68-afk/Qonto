@@ -1,0 +1,147 @@
+body {
+  margin: 0;
+  font-family: "Roboto", Helvetica, Arial, sans-serif;
+  color: #1d1d1f;
+}
+
+.container {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* Banner */
+.banner {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)), url("images/hero.jpg");
+  background-size: cover;
+  background-position: left center;
+  padding: 150px 0;
+  color: #ffffff;
+}
+
+.banner h1 {
+  margin: 0 0 24px;
+  font-size: 46px;
+  font-weight: 700;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+.banner h2 {
+  margin: 0 0 28px;
+  font-size: 28px;
+  font-weight: 300;
+  opacity: 0.9;
+}
+
+.btn {
+  display: inline-block;
+  padding: 18px 24px;
+  background: #6b73e5;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 17px;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn:hover {
+  background: #5961d8;
+}
+
+/* Sections */
+.section {
+  padding: 60px 0;
+}
+
+.section h2 {
+  margin: 0 0 36px;
+  font-size: 26px;
+  font-weight: 700;
+}
+
+/* Cards */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.card {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 18px;
+  background: #ffffff;
+  border-radius: 6px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.12);
+}
+
+.card:last-child {
+  grid-column: 1 / -1;
+}
+
+.card img {
+  width: 140px;
+  height: 140px;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+.card h3 {
+  margin: 0 0 6px;
+  font-size: 22px;
+}
+
+.card p {
+  margin: 0;
+  color: #6b6b75;
+  font-size: 15px;
+}
+
+/* Call to action */
+.cta {
+  background: #f7f8fc;
+  text-align: center;
+}
+
+.cta p {
+  margin: -16px 0 28px;
+  color: #6b6b75;
+  font-size: 18px;
+}
+
+/* Footer */
+.footer {
+  padding: 30px 0;
+  background: #ffffff;
+  color: #6b6b75;
+  font-size: 14px;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .banner {
+    padding: 90px 0;
+  }
+
+  .banner h1 {
+    font-size: 34px;
+  }
+
+  .banner h2 {
+    font-size: 20px;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .card img {
+    width: 100px;
+    height: 100px;
+  }
+}
